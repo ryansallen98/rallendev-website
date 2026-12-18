@@ -153,7 +153,7 @@ proof:
   intro: I work close to the user journey, the numbers, and the people relying on the system.
   items:
     - company: Thrice Agency
-      role: Developer
+      role: Senior Developer
       timeframe: 2026 - Present
       summary: AI, RevOps, and SaaS product maintenance inside a fast-moving agency.
       tags:
